@@ -1,6 +1,7 @@
 <html>
 
 <body style="background-color: #202040;">
+<h1> AVO Spatial Indexing Study </h1>
 
 <center>
 <div style="background-color: #ffff80; border: 1px solid #808080; text-align: left; width: 600px; padding:20px 50px 20px 50px; display: inline-block;">
