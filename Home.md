@@ -6,6 +6,9 @@
 
 <h2 style="color: #000080;">Spatial Indexing Study</h2>
 
+<p>We are going to start updating these pages by copying over content, then rationalizing it all.
+Please bear wit us.</p>
+
 <p>This page is meant for internal use by the participants in the NAVO Spatial Indexing study
 (it won't make much sense to anyone else).  At this point in the study we have identified
 the various ways the astronomical community is using spatial indexing to help retrieve 
