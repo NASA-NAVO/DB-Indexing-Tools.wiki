@@ -1,4 +1,4 @@
-<tt>
+
    Status Report on Indexing - John Good, Bruce Berriman, Tom Donaldson 
    (Feb 2016)
 
@@ -199,4 +199,4 @@
 
    We need to work with Tom D to decide on the queries we need to
    run and the schedule for completing them.
-</tt>
+
