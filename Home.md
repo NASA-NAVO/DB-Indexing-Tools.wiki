@@ -1,7 +1,5 @@
 <html>
-<head>
-<title>NAVO Spatial Indexing Study</title>
-</head>
+
 <body style="background-color: #202040;">
 
 <center>
