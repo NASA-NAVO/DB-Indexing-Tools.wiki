@@ -2,7 +2,7 @@
 <body style="background-color: #202040;">
 
 <center>
-<div style="background-color: white; border: 1px solid #808080; text-align: left; width: 600px; padding:20px 50px 20px 50px; display: inline-block;">
+<div style="background-color: #ffff80; border: 1px solid #808080; text-align: left; width: 600px; padding:20px 50px 20px 50px; display: inline-block;">
 
 <h2 style="color: #000080;">Spatial Indexing Study</h2>
 
